@@ -9,7 +9,7 @@ Docker is used to create a portable environment where the entire pipeline can ru
 - **Script**: `gsh.sh` is placed in `/usr/local/bin` and made executable.
 - **CMD**: Default command is to run the pipeline script.
 
-### Build the Docker Image
+### Build your own Docker image (Optional)
 
 ```bash
 docker build -t gsh-docker-v3 .
