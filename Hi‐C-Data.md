@@ -1,9 +1,11 @@
-The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results) based on the work by [White et al., 2017](https://elifesciences.org/articles/30860). The `RNA-Seq_TPM_Short.tsv` file uploaded on Box has been modified to include TPM counts for 4 developmental stages, namely:
+The Hi-C dataset provided is obtained from [4D Nucleome Data Portal](https://data.4dnucleome.org/Cairns_zf_embryo_HiC) based on the work by [Wike et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8168589/). The four files uploaded under the Box subfolder `Hi-C` are processed files that indicate A/B compartments for the 4 developmental stages, namely:
 1. 128-cell (2.25 hpf)
-2. Dome (4.3 hpf)
-3. 50% epiboly (5.25 hpf)
+2. Sphere (4 hpf)
+3. 50% epiboly (5.3 hpf)
 4. Prim-5 (24 hpf)
 
-For each timepoint, there are 5 biological replicates. For detailed description of the experimental setup, please refer to the original manuscript. To learn more about the developmental timpoints in zebrafish, follow this link https://zfin.org/zf_info/zfbook/stages/
+The A/B compartments have been detected using HiCExplorer (V2.1.4, https://hicexplorer.readthedocs.io/en/latest/content/News.html#release-2-1-4) with hicPCA on 100kb normalized and corrected matrices for each timepoint to create the BigWig of the first and second principal component analysis [Wike et al., 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8168589/). 
 
-The original unmodified dataset is available at [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results).
+To learn more about the developmental timpoints in zebrafish, follow this link https://zfin.org/zf_info/zfbook/stages/
+
+The raw data, and other processed datasets are available at [4D Nucleome Data Portal](https://data.4dnucleome.org/Cairns_zf_embryo_HiC).
