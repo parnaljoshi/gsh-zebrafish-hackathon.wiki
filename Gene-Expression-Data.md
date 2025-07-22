@@ -1,3 +1,5 @@
+### Dataset
+
 The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results) based on the work by [White et al., 2017](https://elifesciences.org/articles/30860). The `RNA-Seq_TPM_Short.tsv` file uploaded on Box has been modified to include TPM counts for 4 developmental stages, namely:
 1. 128-cell (2.25 hpf)
 2. Dome (4.3 hpf)
@@ -8,7 +10,8 @@ For each timepoint, there are 5 biological replicates. For detailed description 
 
 The original unmodified dataset is available at [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results).
 
-Some resources to get started:
+### Resources to get started
+
 1. https://mbernste.github.io/posts/rna_seq_basics/
 2. https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/
 3. https://master.bioconductor.org/packages/release/workflows/vignettes/rnaseqGene/inst/doc/rnaseqGene.html
