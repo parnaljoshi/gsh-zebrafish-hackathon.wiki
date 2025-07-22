@@ -21,3 +21,9 @@ The raw data, and other processed datasets are available at [4D Nucleome Data Po
 5. https://pubmed.ncbi.nlm.nih.gov/30218370/
 
 ### Reading a `.bw` file:
+
+To convert a `.bw` file to a requires `bigWigToWig` tool, which can be downloaded from [UCSC](https://hgdownload.soe.ucsc.edu/admin/exe/). This tool can be used as
+
+```bash
+bigWigToWig in.bw out.wig
+```
