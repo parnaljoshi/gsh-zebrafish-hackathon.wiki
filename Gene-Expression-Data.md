@@ -1,4 +1,4 @@
-The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results) based on the work by [White et al., 2017](https://elifesciences.org/articles/30860). The `RNA-Seq_TPM.tsv` file uploaded on Box has been modified to include TPM counts for 4 developmental stages, namely:
+The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results) based on the work by [White et al., 2017](https://elifesciences.org/articles/30860). The `RNA-Seq_TPM_Short.tsv` file uploaded on Box has been modified to include TPM counts for 4 developmental stages, namely:
 1. 128-cell (2.25 hpf)
 2. Dome (4.3 hpf)
 3. 50% epiboly (5.25 hpf)
