@@ -7,3 +7,9 @@ The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi
 For each timepoint, there are 5 biological replicates. For detailed description of the experimental setup, please refer to the original manuscript. To learn more about the developmental timpoints in zebrafish, follow this link https://zfin.org/zf_info/zfbook/stages/
 
 The original unmodified dataset is available at [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results).
+
+Some resources to get started:
+1. https://mbernste.github.io/posts/rna_seq_basics/
+2. https://www.rna-seqblog.com/rpkm-fpkm-and-tpm-clearly-explained/
+3. https://master.bioconductor.org/packages/release/workflows/vignettes/rnaseqGene/inst/doc/rnaseqGene.html
+4. https://www.bioconductor.org/packages/devel/bioc/vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf
