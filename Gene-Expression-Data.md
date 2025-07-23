@@ -8,7 +8,7 @@ The RNA-Seq dataset provided is obtained from [Expression Atlas](https://www.ebi
 
 For each timepoint, there are 5 biological replicates. For detailed description of the experimental setup, please refer to the original manuscript. To learn more about the developmental timpoints in zebrafish, follow this link https://zfin.org/zf_info/zfbook/stages/
 
-The original unmodified dataset is available at [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results).
+The original unmodified dataset is available on [Expression Atlas](https://www.ebi.ac.uk/gxa/experiments/E-ERAD-475/Results).
 
 ### Resources to get started
 
