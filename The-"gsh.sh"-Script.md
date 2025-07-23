@@ -14,4 +14,4 @@ The `gsh.sh` file is a Bash script that runs a genomic analysis pipeline to iden
   - Extracts FASTA sequences of those regions.
 - **Output**:
   - All intermediate and final outputs are saved in `tmpGsh/`, `Safe_harbors.bed`, and `Safe_harbors.fasta`.
-  - Final output is copied into the `/output` folder for visibility outside the Docker container.
+  - Final output is copied into the `Output/` folder for visibility outside the Docker container.
